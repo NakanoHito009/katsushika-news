@@ -1,91 +1,118 @@
 [
   {
-    "id": "a5a82934",
-    "title": "【重要】（令和9年4月1日利用分より）営利目的の対象施設が拡大します",
+    "id": "ba0e3816",
+    "title": "ウェルピアかつしか改修工事に伴う施設利用について",
+    "category": "イベント",
+    "categorySlug": "event",
+    "date": "2026-12-02",
+    "summary": "ウェルピアかつしか改修工事に伴う施設利用についてについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/institution/1030223/1044206.html"
+  },
+  {
+    "id": "1170b5ca",
+    "title": "こすげ地区図書館の休館について",
     "category": "区政",
     "categorySlug": "kusei",
-    "date": "2026-12-01",
-    "summary": "【重要】（令和9年4月1日利用分より）営利目的の対象施設が拡大しますについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030217/1043732.html"
+    "date": "2026-12-02",
+    "summary": "こすげ地区図書館の休館についてについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1030208/1002754/1044070.html"
   },
   {
-    "id": "584bfc4d",
-    "title": "公園との境界確認について",
+    "id": "822e822a",
+    "title": "宣言事業者一覧（ま行）",
     "category": "区政",
     "categorySlug": "kusei",
-    "date": "2026-12-01",
-    "summary": "公園との境界確認についてについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/planning/1003408/1032144.html"
+    "date": "2026-12-02",
+    "summary": "宣言事業者一覧（ま行）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/1000011/1027574/1041529/1041598.html"
   },
   {
-    "id": "e8350008",
-    "title": "区立幼稚園・小中学校臨時休業情報（インフルエンザ・新型コロナウイルス感染症等）",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-01",
-    "summary": "区立幼稚園・小中学校臨時休業情報（インフルエンザ・新型コロナウイルス感染症等）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kosodate/1000057/1002475/1002552.html"
+    "id": "af3729e7",
+    "title": "宣言事業者一覧（か行）",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "宣言事業者一覧（か行）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/1000011/1027574/1041529/1041593.html"
   },
   {
-    "id": "cf024a6b",
-    "title": "見守り配食サービス",
+    "id": "6c7ec30e",
+    "title": "宣言事業者一覧（あ行）",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "宣言事業者一覧（あ行）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/1000011/1027574/1041529/1041531.html"
+  },
+  {
+    "id": "2657fc84",
+    "title": "葛飾区中小企業の景況",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "葛飾区中小企業の景況についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/1000011/1030233/1000070/1029639.html"
+  },
+  {
+    "id": "7176534d",
+    "title": "高齢者福祉サービスを申請される事業者の皆様へ",
     "category": "福祉",
     "categorySlug": "fukushi",
-    "date": "2026-12-01",
-    "summary": "見守り配食サービスについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kenkou/1000052/1030186/1002141/1002165.html"
+    "date": "2026-12-02",
+    "summary": "高齢者福祉サービスを申請される事業者の皆様へについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/1000011/1000069/1005251/1010429.html"
   },
   {
-    "id": "32a2ebef",
-    "title": "「かつしかPAY」（かつしかデジタルプレミアム付商品券）",
+    "id": "5b08f5ad",
+    "title": "葛飾区立図書館システム復旧のお知らせ",
     "category": "区政",
     "categorySlug": "kusei",
-    "date": "2026-12-01",
-    "summary": "「かつしかPAY」（かつしかデジタルプレミアム付商品券）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/business/1000066/1004933/1026728.html"
+    "date": "2026-12-02",
+    "summary": "葛飾区立図書館システム復旧のお知らせについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1030208/1002754/1044300.html"
   },
   {
-    "id": "7556de54",
-    "title": "こち亀デジタルdeスポットラリーについて",
+    "id": "101720b9",
+    "title": "【終了しました】令和8年度「中川かわまちづくりイベント（金町地区会場）」を開催します！",
+    "category": "イベント",
+    "categorySlug": "event",
+    "date": "2026-12-02",
+    "summary": "【終了しました】令和8年度「中川かわまちづくりイベント（金町地区会場）」を開催します！についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/planning/1003614/1036877/1043672.html"
+  },
+  {
+    "id": "c196d468",
+    "title": "第13回 葛飾柴又帝釈天全国書道コンクール　作品募集",
     "category": "区政",
     "categorySlug": "kusei",
-    "date": "2026-12-01",
-    "summary": "こち亀デジタルdeスポットラリーについてについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/tourism/1000064/1030204/1037911.html"
+    "date": "2026-12-02",
+    "summary": "第13回 葛飾柴又帝釈天全国書道コンクール　作品募集についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1002757/1030209/1033870.html"
   },
   {
-    "id": "eb65e8dc",
-    "title": "路線バス運転手募集",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-01",
-    "summary": "路線バス運転手募集についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/planning/1030243/1003616/1035226.html"
+    "id": "6d793140",
+    "title": "すくすく歯育て歯科健康診査（2歳児 歯科健診）",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-02",
+    "summary": "すくすく歯育て歯科健康診査（2歳児 歯科健診）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kenkou/1000050/1001804/1023236.html"
   },
   {
-    "id": "592559c3",
-    "title": "ヤングケアラー相談（そうだん）・支援先（しえんさき）情報（じょうほう）",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-01",
-    "summary": "ヤングケアラー相談（そうだん）・支援先（しえんさき）情報（じょうほう）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kosodate/1000056/1023387/1034474.html"
-  },
-  {
-    "id": "d0364d80",
-    "title": "工事・設計等委託成績優良企業",
-    "category": "生活情報",
-    "categorySlug": "seikatsu",
-    "date": "2026-12-01",
-    "summary": "工事・設計等委託成績優良企業についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/business/1000011/1000067/1005053/1005174.html"
+    "id": "256fcfe0",
+    "title": "令和8年度 長寿歯科健康診査は終了いたしました。",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-02",
+    "summary": "令和8年度 長寿歯科健康診査は終了いたしました。についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kenkou/1000050/1001788/1001809.html"
   },
   {
     "id": "e4c02d2b",
     "title": "粗大ごみリユース情報　 有料リユース品について",
     "category": "生活情報",
     "categorySlug": "seikatsu",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "summary": "粗大ごみリユース情報　 有料リユース品についてについての最新情報です。詳細はリンクよりご確認ください。",
     "url": "https://www.city.katsushika.lg.jp/kurashi/1000048/1001534/1001576.html"
   },
@@ -94,179 +121,152 @@
     "title": "粗大ごみリユース情報　 無料リユース家具について",
     "category": "生活情報",
     "categorySlug": "seikatsu",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "summary": "粗大ごみリユース情報　 無料リユース家具についてについての最新情報です。詳細はリンクよりご確認ください。",
     "url": "https://www.city.katsushika.lg.jp/kurashi/1000048/1001534/1001575.html"
   },
   {
-    "id": "d4f33a95",
-    "title": "不用品交換情報をご利用ください。",
+    "id": "fb465fde",
+    "title": "魅力を見つけ、入り口をつくる。 goyemon 武内賢太さんが大切にするものづくり",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "魅力を見つけ、入り口をつくる。 goyemon 武内賢太さんが大切にするものづくりについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/citypromotion/1041246/1041276/1044311.html"
+  },
+  {
+    "id": "21af9946",
+    "title": "かつしか若者未来会議",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "かつしか若者未来会議についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/kouho/1005539/1035312.html"
+  },
+  {
+    "id": "388fef29",
+    "title": "葛飾区防犯講演会",
+    "category": "イベント",
+    "categorySlug": "event",
+    "date": "2026-12-02",
+    "summary": "葛飾区防犯講演会についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/event/1000108/1030083.html"
+  },
+  {
+    "id": "8132bec0",
+    "title": "フードドライブ運動を推進しています",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "フードドライブ運動を推進していますについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kurashi/1000048/1001534/1026168.html"
+  },
+  {
+    "id": "23f01cef",
+    "title": "葛飾区ランニング（ウォーキング）ステーションサービスをご利用いただけます！",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "葛飾区ランニング（ウォーキング）ステーションサービスをご利用いただけます！についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1019319.html"
+  },
+  {
+    "id": "b2133282",
+    "title": "第79回葛飾区民体育大会スキー競技会",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "第79回葛飾区民体育大会スキー競技会についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030212/1010077.html"
+  },
+  {
+    "id": "0b6879dc",
+    "title": "診療所（歯科診療所）の新規開設について（医療法人開設用）",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "診療所（歯科診療所）の新規開設について（医療法人開設用）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/online/1007359/1030292/1007374/1007413/1007535/1007539.html"
+  },
+  {
+    "id": "db0ff893",
+    "title": "診療所（歯科診療所）の新規開設について（個人開設用）",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "診療所（歯科診療所）の新規開設について（個人開設用）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/online/1007359/1030292/1007374/1007413/1007535/1007538.html"
+  },
+  {
+    "id": "3db5d575",
+    "title": "区民相談のご案内",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-02",
+    "summary": "区民相談のご案内についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/kouho/1005539/1005700.html"
+  },
+  {
+    "id": "78cf6ff8",
+    "title": "産業・ビジネス・しごと",
     "category": "区政",
     "categorySlug": "kusei",
     "date": "2026-12-01",
-    "summary": "不用品交換情報をご利用ください。についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000048/1001534/1001573.html"
+    "summary": "産業・ビジネス・しごとについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/index.html"
   },
   {
-    "id": "5727507b",
-    "title": "小学生向け「エコ工作体験　とびだせ！！恵方巻きちゃん！」",
-    "category": "イベント",
-    "categorySlug": "event",
-    "date": "2026-11-30",
-    "summary": "小学生向け「エコ工作体験　とびだせ！！恵方巻きちゃん！」についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000106/1044152.html"
+    "id": "27a4f402",
+    "title": "公共工事等発注予定（令和8年12月2日）",
+    "category": "生活情報",
+    "categorySlug": "seikatsu",
+    "date": "2026-12-01",
+    "summary": "公共工事等発注予定（令和8年12月2日）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/1000011/1000067/1005050/1044246.html"
   },
   {
-    "id": "53936735",
-    "title": "コープ葛飾白鳥店とコープ亀有店で「フード&文房具ドライブ」を実施します",
-    "category": "イベント",
-    "categorySlug": "event",
-    "date": "2026-11-30",
-    "summary": "コープ葛飾白鳥店とコープ亀有店で「フード&文房具ドライブ」を実施しますについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000107/1044080.html"
-  },
-  {
-    "id": "e2e593cb",
-    "title": "公立学童保育クラブ　5月以降の随時入会案内 （令和8年度）",
+    "id": "a529443d",
+    "title": "【子ども総合センター】令和9年度採用　会計年度任用職員（発達支援専門員　福祉）を募集します",
     "category": "子育て",
     "categorySlug": "kosodate",
-    "date": "2026-11-30",
-    "summary": "公立学童保育クラブ　5月以降の随時入会案内 （令和8年度）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kosodate/1000057/1039481/1039488/1040040.html"
+    "date": "2026-12-01",
+    "summary": "【子ども総合センター】令和9年度採用　会計年度任用職員（発達支援専門員　福祉）を募集しますについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1036269.html"
   },
   {
-    "id": "1683f191",
-    "title": "令和9年4月採用　会計年度任用職員（学校用務員）を募集します",
+    "id": "49dc2b59",
+    "title": "【子ども総合センター】令和9年度会計年度任用職員（発達支援専門員　心理）を募集します",
     "category": "子育て",
     "categorySlug": "kosodate",
-    "date": "2026-11-30",
-    "summary": "令和9年4月採用の会計年度任用職員（学校用務員）を募集します",
-    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1037128.html"
+    "date": "2026-12-01",
+    "summary": "【子ども総合センター】令和9年度会計年度任用職員（発達支援専門員　心理）を募集しますについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1033617.html"
   },
   {
-    "id": "f106c42d",
-    "title": "葛飾区子ども・若者支援活動費助成団体紹介",
+    "id": "c66065bc",
+    "title": "子ども総合センター　子ども家庭支援相談員募集",
     "category": "子育て",
     "categorySlug": "kosodate",
-    "date": "2026-11-30",
-    "summary": "葛飾区子ども・若者支援活動費助成団体紹介についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kosodate/1000056/1023387/1031282.html"
+    "date": "2026-12-01",
+    "summary": "子ども総合センター　子ども家庭支援相談員募集についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1031058.html"
   },
   {
-    "id": "f73387fb",
-    "title": "令和9年度「かつしか教室」の参加者を募集します",
+    "id": "04fa5b11",
+    "title": "【子ども総合センター】令和9年度 会計年度任用職員（主任発達支援専門員　心理）を募集します",
     "category": "子育て",
     "categorySlug": "kosodate",
-    "date": "2026-11-30",
-    "summary": "令和9年度「かつしか教室」の参加者を募集しますについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kosodate/1002752/1027554/1022518.html"
+    "date": "2026-12-01",
+    "summary": "【子ども総合センター】令和9年度 会計年度任用職員（主任発達支援専門員　心理）を募集しますについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1030444.html"
   },
   {
-    "id": "c05136a6",
-    "title": "運動習慣推進プラチナ・フィットネス",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-11-30",
-    "summary": "運動習慣推進プラチナ・フィットネスについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kenkou/1000052/1002142/1002186.html"
-  },
-  {
-    "id": "79975236",
-    "title": "選挙管理委員会開催予定",
-    "category": "イベント",
-    "categorySlug": "event",
-    "date": "2026-11-30",
-    "summary": "選挙管理委員会開催予定についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/information/1000080/1020039/1018271.html"
-  },
-  {
-    "id": "3d0e265b",
-    "title": "選挙権と選挙人名簿",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-11-30",
-    "summary": "選挙権と選挙人名簿についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/information/1000080/1020042/1005836.html"
-  },
-  {
-    "id": "67666bd6",
-    "title": "かつしかエコライフプラザ　12月の予定",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-11-30",
-    "summary": "かつしかエコライフプラザ　12月の予定についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000048/1010923/1044267.html"
-  },
-  {
-    "id": "b02a71e5",
-    "title": "ウェルピアかつしか保全工事に伴う　子ども発達センターの運営について",
+    "id": "8efa6864",
+    "title": "子ども総合センター　子ども家庭相談補助員　募集",
     "category": "子育て",
     "categorySlug": "kosodate",
-    "date": "2026-11-30",
-    "summary": "このたび、ウェルピアかつしかの保全工事に伴い、子ども発達センターでは、下記の期間（第1期、第2期）に通常とは異なる運営を予定しています。 \nお子さんの安全を最優先に工事を実施するため、ご理解とご協力をお願いいたします。",
-    "url": "https://www.city.katsushika.lg.jp/institution/1030223/1029175/1044162/index.html"
-  },
-  {
-    "id": "a0b77d23",
-    "title": "令和8年生活のしづらさなどに関する調査（全国在宅障害児・者等実態調査）にご協力ください",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-11-30",
-    "summary": "令和8年生活のしづらさなどに関する調査（全国在宅障害児・者等実態調査）にご協力くださいについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kenkou/1000053/1043389.html"
-  },
-  {
-    "id": "3259d17a",
-    "title": "（申込終了）【シニア向け】介護予防・健康長寿講座　堀切会場（全2回）",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-11-30",
-    "summary": "（申込終了）【シニア向け】介護予防・健康長寿講座　堀切会場（全2回）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000106/1030298/1043215.html"
-  },
-  {
-    "id": "81a6ab9d",
-    "title": "かつしか障害者雇用セミナー",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-11-30",
-    "summary": "かつしか障害者雇用セミナーについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/business/1019383/1040436.html"
-  },
-  {
-    "id": "8213f81c",
-    "title": "マンション向け防災講座を実施します",
-    "category": "防災",
-    "categorySlug": "bousai",
-    "date": "2026-11-30",
-    "summary": "マンションの強みを活かした防災対策について学んでいただくための防災講座を実施いたします。いざという時に備えて、「自助」・「共助」の取組を確認しましょう。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1004028/1000063/1004029/1037524/index.html"
-  },
-  {
-    "id": "b752dedd",
-    "title": "葛飾区子ども発達センター（本園）",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-11-30",
-    "summary": "葛飾区子ども発達センター（本園）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/institution/1030223/1029175/1028696.html"
-  },
-  {
-    "id": "b77d7d1c",
-    "title": "【終了しました】～測って、知ろう～体力テスト（11/29奥戸会場）",
-    "category": "イベント",
-    "categorySlug": "event",
-    "date": "2026-11-30",
-    "summary": "【終了しました】～測って、知ろう～体力テスト（11/29奥戸会場）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000112/1022650.html"
-  },
-  {
-    "id": "5153f86a",
-    "title": "12月16日・12月17日　障害者施設自主生産品販売会",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-11-29",
-    "summary": "12月16日・12月17日　障害者施設自主生産品販売会についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kenkou/1000053/1044045.html"
+    "date": "2026-12-01",
+    "summary": "子ども総合センター　子ども家庭相談補助員　募集についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1030134.html"
   }
 ]
