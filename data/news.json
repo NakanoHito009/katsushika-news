@@ -1,5 +1,95 @@
 [
   {
+    "id": "57871d27",
+    "title": "薬事関係施設一覧表",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-04",
+    "summary": "薬事関係施設一覧表についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/online/1007359/1030292/1007374/1007412/1043392.html"
+  },
+  {
+    "id": "3c79f498",
+    "title": "医務関係施設一覧表",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-04",
+    "summary": "医務関係施設一覧表についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/online/1007359/1030292/1007374/1007413/1043256.html"
+  },
+  {
+    "id": "37f60fb0",
+    "title": "こち亀グッズ＆グルメ開発・販売中！",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-04",
+    "summary": "こち亀グッズ＆グルメ開発・販売中！についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1000064/1030204/1037609.html"
+  },
+  {
+    "id": "c66065bc",
+    "title": "子ども総合センター　子ども家庭支援相談員募集",
+    "category": "子育て",
+    "categorySlug": "kosodate",
+    "date": "2026-12-04",
+    "summary": "子ども総合センター　子ども家庭支援相談員募集についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1031058.html"
+  },
+  {
+    "id": "d9a52dd4",
+    "title": "令和8年度ライティング・コラボレーションかなまち",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-04",
+    "summary": "令和8年度ライティング・コラボレーションかなまちについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1000064/1030204/1022175/1030508.html"
+  },
+  {
+    "id": "8efa6864",
+    "title": "子ども総合センター　子ども家庭相談補助員　募集",
+    "category": "子育て",
+    "categorySlug": "kosodate",
+    "date": "2026-12-04",
+    "summary": "子ども総合センター　子ども家庭相談補助員　募集についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1030134.html"
+  },
+  {
+    "id": "70a5dd29",
+    "title": "介護保険　福祉用具購入費受領委任払い制度について",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-04",
+    "summary": "介護保険　福祉用具購入費受領委任払い制度についてについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/online/1007359/1030292/1007375/1013415.html"
+  },
+  {
+    "id": "bb5c8f4d",
+    "title": "住民基本台帳の閲覧（不特定閲覧）をするためにはどんな手続きが必要ですか。",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-04",
+    "summary": "住民基本台帳の閲覧（不特定閲覧）をするためにはどんな手続きが必要ですか。についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/faq/1030287/1007687/1009667/1009674.html"
+  },
+  {
+    "id": "4ea75969",
+    "title": "介護保険　住宅改修費申請書等",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-04",
+    "summary": "介護保険　住宅改修費申請書等についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/online/1007359/1030292/1007375/1007565.html"
+  },
+  {
+    "id": "45e8b4a4",
+    "title": "介護サービス事業者一覧",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-04",
+    "summary": "介護サービス事業者一覧についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kenkou/1000051/1002106/1002118.html"
+  },
+  {
     "id": "c2bb3ccb",
     "title": "令和6年能登半島地震の影響により、避難されている方のマイナンバーカードの暗証番号の再設定及び再発行手数料について",
     "category": "防災",
@@ -178,95 +268,5 @@
     "date": "2026-12-03",
     "summary": "葛飾区ワーク・ライフ・バランス推進企業認定制度についての最新情報です。詳細はリンクよりご確認ください。",
     "url": "https://www.city.katsushika.lg.jp/information/1000082/1030252/1005915/1038818.html"
-  },
-  {
-    "id": "393c6796",
-    "title": "男女平等推進センターWhat's　New",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "男女平等推進センターWhat's　Newについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/information/1000082/1030252/1005915/1005930.html"
-  },
-  {
-    "id": "c14e4e13",
-    "title": "マイナンバー（個人番号カード・通知カード）",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "マイナンバー（個人番号カード・通知カード）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000046/1001402/index.html"
-  },
-  {
-    "id": "bcd3f9d9",
-    "title": "よくある質問・その他",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "よくある質問・その他についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000046/1001402/1044322/index.html"
-  },
-  {
-    "id": "5991a1f5",
-    "title": "注目情報",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "注目情報についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000046/1001402/1044321/index.html"
-  },
-  {
-    "id": "ea084de8",
-    "title": "カードに関する各種手続き",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "カードに関する各種手続きについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000046/1001402/1044319/index.html"
-  },
-  {
-    "id": "942377c1",
-    "title": "カードの更新",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "カードの更新についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000046/1001402/1044318/index.html"
-  },
-  {
-    "id": "68c68e5f",
-    "title": "カードを受け取る",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "カードを受け取るについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000046/1001402/1044317/index.html"
-  },
-  {
-    "id": "56d5098e",
-    "title": "カードを申請する",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "カードを申請するについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000046/1001402/1044315/index.html"
-  },
-  {
-    "id": "383a4730",
-    "title": "制度について",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "制度についてについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000046/1001402/1044313/index.html"
-  },
-  {
-    "id": "8a6ffd0d",
-    "title": "葛飾区耐震改修促進計画（改定素案）に対する区民意見提出手続（パブリック・コメント手続）について",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-03",
-    "summary": "葛飾区耐震改修促進計画（改定素案）に対する区民意見提出手続（パブリック・コメント手続）についてについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1003399/1030171/1044308.html"
   }
 ]
