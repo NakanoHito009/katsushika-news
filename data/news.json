@@ -1,5 +1,59 @@
 [
   {
+    "id": "6fe51af9",
+    "title": "消費生活センター  リサイクルコーナー・フリーマーケットの開催について",
+    "category": "イベント",
+    "categorySlug": "event",
+    "date": "2026-12-12",
+    "summary": "消費生活センター  リサイクルコーナー・フリーマーケットの開催について",
+    "url": "https://www.city.katsushika.lg.jp/kurashi/1004028/1030175/1003400/1022731.html"
+  },
+  {
+    "id": "19a0c80f",
+    "title": "令和8年度　東京聖栄大学公開講座のご案内",
+    "category": "子育て",
+    "categorySlug": "kosodate",
+    "date": "2026-12-12",
+    "summary": "令和8年度　東京聖栄大学公開講座のご案内についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kosodate/1002752/1027554/1020436.html"
+  },
+  {
+    "id": "b5833c88",
+    "title": "令和8年度　地域健康づくり講演会",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-11",
+    "summary": "令和8年度　地域健康づくり講演会についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/event/1000108/1043671.html"
+  },
+  {
+    "id": "2d8c61ca",
+    "title": "宣言事業者一覧（は行）",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-11",
+    "summary": "宣言事業者一覧（は行）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/1000011/1027574/1041529/1041597.html"
+  },
+  {
+    "id": "af3729e7",
+    "title": "宣言事業者一覧（か行）",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-11",
+    "summary": "宣言事業者一覧（か行）についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/business/1000011/1027574/1041529/1041593.html"
+  },
+  {
+    "id": "bbe69b3c",
+    "title": "交通事故を防ぎましょう",
+    "category": "生活情報",
+    "categorySlug": "seikatsu",
+    "date": "2026-12-11",
+    "summary": "交通事故を防ぎましょうについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/planning/1030243/1003615/1003748.html"
+  },
+  {
     "id": "fd8318fb",
     "title": "令和8年度葛飾区職員（栄養士・1類）採用選考を実施します",
     "category": "区政",
@@ -214,59 +268,5 @@
     "date": "2026-12-10",
     "summary": "令和9年1月23日（土曜日）　多文化共生セミナー「映画からはじめる多文化共生　～外国につながる若者たちと共につくる地域社会～」を開催しますについての最新情報です。詳細はリンクよりご確認ください。",
     "url": "https://www.city.katsushika.lg.jp/information/1000087/1030269/1022739/1040611.html"
-  },
-  {
-    "id": "9cf2aba7",
-    "title": "農家さん・農産高校の先生に直接話を聞いて葛飾の農業を応援しよう",
-    "category": "イベント",
-    "categorySlug": "event",
-    "date": "2026-12-10",
-    "summary": "農家さん・農産高校の先生に直接話を聞いて葛飾の農業を応援しようについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000106/1036991.html"
-  },
-  {
-    "id": "4154696d",
-    "title": "かつしか区民大学『司法書士と学ぶ相続（手続き編） 』（四つ木会場）",
-    "category": "イベント",
-    "categorySlug": "event",
-    "date": "2026-12-10",
-    "summary": "かつしか区民大学『司法書士と学ぶ相続（手続き編） 』（四つ木会場）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000106/1027673.html"
-  },
-  {
-    "id": "d0ed53ac",
-    "title": "【シニア向け】ふらっとみんなで脳トレ",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-12-10",
-    "summary": "【シニア向け】ふらっとみんなで脳トレについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000106/1030298/1023557.html"
-  },
-  {
-    "id": "fd655c85",
-    "title": "消費生活相談員（会計年度任用職員）を募集します",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-10",
-    "summary": "消費生活相談員（会計年度任用職員）を募集しています",
-    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1017613.html"
-  },
-  {
-    "id": "790c6edb",
-    "title": "葛飾区宅地開発指導要綱",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-10",
-    "summary": "葛飾区宅地開発指導要綱についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/online/1007359/1007384/1007392/1007624.html"
-  },
-  {
-    "id": "9d00ba8a",
-    "title": "葛飾区障害者生活介護事業所",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-12-10",
-    "summary": "葛飾区障害者生活介護事業所についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/institution/1030223/1000095/1006827.html"
   }
 ]
