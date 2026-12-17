@@ -1,5 +1,50 @@
 [
   {
+    "id": "ae8407ea",
+    "title": "障害者スポーツ指導者等派遣制度",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-16",
+    "summary": "障害者スポーツ指導者等派遣制度についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030215/1042579.html"
+  },
+  {
+    "id": "7b117870",
+    "title": "令和8年度　葛飾区パラスポーツ指導員養成講習会",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-16",
+    "summary": "令和8年度　葛飾区パラスポーツ指導員養成講習会についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1021987.html"
+  },
+  {
+    "id": "48724727",
+    "title": "葛飾区緑化推進協力員",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-16",
+    "summary": "葛飾区緑化推進協力員についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kurashi/1000062/1030174/1021851.html"
+  },
+  {
+    "id": "9d75b3f1",
+    "title": "震災復興まちづくり訓練について",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-16",
+    "summary": "震災復興まちづくり訓練についてについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kurashi/1004028/1000063/1015635.html"
+  },
+  {
+    "id": "ff03d922",
+    "title": "ゆりかご葛飾",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-16",
+    "summary": "ゆりかご葛飾についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kenkou/1000050/1001803/1014924.html"
+  },
+  {
     "id": "b8eb0e24",
     "title": "住宅宿泊事業（民泊）及び旅館業の事業者向けのお知らせ",
     "category": "区政",
@@ -223,50 +268,5 @@
     "date": "2026-12-15",
     "summary": "令和8年4月キッズ教室「プラバン♪コッププラバン」についての最新情報です。詳細はリンクよりご確認ください。",
     "url": "https://www.city.katsushika.lg.jp/institution/1030224/1000099/1002759/1031951/1036029/1044154.html"
-  },
-  {
-    "id": "3e1d85e8",
-    "title": "（申込終了）【シニア向け】介護予防・健康長寿講座　水元会場（全2回）",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-12-15",
-    "summary": "（申込終了）【シニア向け】介護予防・健康長寿講座　水元会場（全2回）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000106/1030298/1042044.html"
-  },
-  {
-    "id": "33f5160a",
-    "title": "長期療養を必要とする疾病等により定期予防接種を受けられなかった方の特例制度",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-12-15",
-    "summary": "長期療養を必要とする疾病等により定期予防接種を受けられなかった方の特例制度についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kenkou/1000050/1001800/1039087.html"
-  },
-  {
-    "id": "77ae17d6",
-    "title": "葛飾区送迎保育ステーションモデル事業のご案内",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-15",
-    "summary": "葛飾区送迎保育ステーションモデル事業のご案内についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kosodate/1000056/1002333/1036316.html"
-  },
-  {
-    "id": "b49a016c",
-    "title": "きらめきのまち創出事業情報（イルミネーション情報）",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-15",
-    "summary": "きらめきのまち創出事業情報（イルミネーション情報）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/information/1030313/1044426.html"
-  },
-  {
-    "id": "4fbd2a2f",
-    "title": "区民体育大会等結果",
-    "category": "区政",
-    "categorySlug": "kusei",
-    "date": "2026-12-15",
-    "summary": "区民体育大会等結果についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/tourism/1002753/1038810.html"
   }
 ]
