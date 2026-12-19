@@ -1,5 +1,32 @@
 [
   {
+    "id": "595cdaf5",
+    "title": "地域スポーツクラブイベントのご紹介",
+    "category": "イベント",
+    "categorySlug": "event",
+    "date": "2026-12-19",
+    "summary": "地域スポーツクラブイベントのご紹介についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1043716.html"
+  },
+  {
+    "id": "4e777f6c",
+    "title": "「かつしか知っ得メモ」の紹介",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-19",
+    "summary": "「かつしか知っ得メモ」の紹介についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kenkou/1030184/1001796/1001954.html"
+  },
+  {
+    "id": "44e88e16",
+    "title": "空き家個別相談会",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-19",
+    "summary": "空き家個別相談会についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kurashi/1003399/1030173/1031818.html"
+  },
+  {
     "id": "af4e1e74",
     "title": "空家等の対応状況及び措置の実績",
     "category": "区政",
@@ -241,32 +268,5 @@
     "date": "2026-12-17",
     "summary": "区立保育園会計年度任用職員（看護師）を募集しますについての最新情報です。詳細はリンクよりご確認ください。",
     "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1020177.html"
-  },
-  {
-    "id": "f18d299c",
-    "title": "医療安全情報の提供",
-    "category": "福祉",
-    "categorySlug": "fukushi",
-    "date": "2026-12-17",
-    "summary": "医療安全情報の提供についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kenkou/1000050/1037579/1037766.html"
-  },
-  {
-    "id": "5193293c",
-    "title": "子育て家庭等家事サポーター派遣事業",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-17",
-    "summary": "子育て家庭等家事サポーター派遣事業についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kosodate/1000056/1002333/1025713.html"
-  },
-  {
-    "id": "e4c02d2b",
-    "title": "粗大ごみリユース情報　 有料リユース品について",
-    "category": "生活情報",
-    "categorySlug": "seikatsu",
-    "date": "2026-12-17",
-    "summary": "粗大ごみリユース情報　 有料リユース品についてについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/kurashi/1000048/1001534/1001576.html"
   }
 ]
