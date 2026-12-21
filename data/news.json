@@ -1,5 +1,23 @@
 [
   {
+    "id": "8aaa7dd2",
+    "title": "第19回堀切大凧揚げ大会",
+    "category": "イベント",
+    "categorySlug": "event",
+    "date": "2026-12-20",
+    "summary": "第19回堀切大凧揚げ大会についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/event/1000107/1044019.html"
+  },
+  {
+    "id": "75d09a46",
+    "title": "令和8年度特別支援教育推進委員会を傍聴できます",
+    "category": "子育て",
+    "categorySlug": "kosodate",
+    "date": "2026-12-20",
+    "summary": "令和8年度特別支援教育推進委員会を傍聴できますについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kosodate/1000057/1002475/1035522.html"
+  },
+  {
     "id": "595cdaf5",
     "title": "地域スポーツクラブイベントのご紹介",
     "category": "イベント",
@@ -250,23 +268,5 @@
     "date": "2026-12-17",
     "summary": "交流保育事業「笑みフル」についての最新情報です。詳細はリンクよりご確認ください。",
     "url": "https://www.city.katsushika.lg.jp/kosodate/1000056/1002333/1025081.html"
-  },
-  {
-    "id": "29656cd7",
-    "title": "区立保育園会計年度任用職員（要支援児保育士）を募集します",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-17",
-    "summary": "区立保育園会計年度任用職員（要支援児保育士）を募集しますについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1022355.html"
-  },
-  {
-    "id": "92714922",
-    "title": "区立保育園会計年度任用職員（看護師）を募集します",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-17",
-    "summary": "区立保育園会計年度任用職員（看護師）を募集しますについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/information/1000086/saiyou/1006506/1020177.html"
   }
 ]
