@@ -1,5 +1,86 @@
 [
   {
+    "id": "21af9946",
+    "title": "かつしか若者未来会議",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-25",
+    "summary": "かつしか若者未来会議についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/kouho/1005539/1035312.html"
+  },
+  {
+    "id": "2d199fa3",
+    "title": "休日・夜間応急診療のご案内",
+    "category": "福祉",
+    "categorySlug": "fukushi",
+    "date": "2026-12-25",
+    "summary": "休日・夜間応急診療のご案内についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/kenkou/1000050/1001801/1002045.html"
+  },
+  {
+    "id": "e9313b98",
+    "title": "葛飾区統計書　第70回（令和8年刊行）2026",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-25",
+    "summary": "葛飾区統計書　第70回（令和8年刊行）2026についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/information/1000083/1005977/1027210/1044508.html"
+  },
+  {
+    "id": "543320e0",
+    "title": "放置自転車追放及び盗難防止キャンペーンを実施しました",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-25",
+    "summary": "放置自転車追放及び盗難防止キャンペーンを実施しましたについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/planning/1030243/1029048/1044428.html"
+  },
+  {
+    "id": "dcc62ce4",
+    "title": "【定員に達したため、受付を終了いたしました。】中央図書館地域ゆかりの講演会「私たちの知らない葛飾区の歴史」",
+    "category": "イベント",
+    "categorySlug": "event",
+    "date": "2026-12-25",
+    "summary": "【定員に達したため、受付を終了いたしました。】中央図書館地域ゆかりの講演会「私たちの知らない葛飾区の歴史」についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/event/1000116/1043946.html"
+  },
+  {
+    "id": "a34e0887",
+    "title": "令和8年度　ブックスタート公開講演会「ブックスタートからひろがる絵本の楽しみ」",
+    "category": "イベント",
+    "categorySlug": "event",
+    "date": "2026-12-25",
+    "summary": "令和8年度　ブックスタート公開講演会「ブックスタートからひろがる絵本の楽しみ」についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/event/1000116/1041117.html"
+  },
+  {
+    "id": "9ab0ef48",
+    "title": "河川敷のトイレ改修工事のお知らせ",
+    "category": "生活情報",
+    "categorySlug": "seikatsu",
+    "date": "2026-12-25",
+    "summary": "河川敷のトイレ改修工事のお知らせについての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030217/1040987.html"
+  },
+  {
+    "id": "70ba6518",
+    "title": "自転車は、歩道を通行できるの？",
+    "category": "区政",
+    "categorySlug": "kusei",
+    "date": "2026-12-25",
+    "summary": "自転車は、歩道を通行できるの？についての最新情報です。詳細はリンクよりご確認ください。",
+    "url": "https://www.city.katsushika.lg.jp/planning/1030243/1003615/1037989.html"
+  },
+  {
+    "id": "080f0c78",
+    "title": "令和8年度朝食レシピコンテストの入賞作品が決まりました",
+    "category": "子育て",
+    "categorySlug": "kosodate",
+    "date": "2026-12-25",
+    "summary": "令和8年度朝食レシピコンテストの入賞作品が決まりました",
+    "url": "https://www.city.katsushika.lg.jp/kosodate/1000057/1030200/1002674/1030568.html"
+  },
+  {
     "id": "7062aaeb",
     "title": "会計年度任用職員（福祉事務所メンタルケース支援員）の募集",
     "category": "福祉",
@@ -187,86 +268,5 @@
     "date": "2026-12-24",
     "summary": "柴又児童館令和9年1月の行事予定についての最新情報です。詳細はリンクよりご確認ください。",
     "url": "https://www.city.katsushika.lg.jp/event/1000114/1000785/1044217.html"
-  },
-  {
-    "id": "883e8785",
-    "title": "白鳥児童館令和9年1月の行事予定",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-24",
-    "summary": "白鳥児童館令和9年1月の行事予定についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1000114/1000795/1044205.html"
-  },
-  {
-    "id": "c24e156f",
-    "title": "子ども未来プラザ鎌倉からのお知らせ（1月プラザだより）",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-24",
-    "summary": "子ども未来プラザ鎌倉からのお知らせ（1月プラザだより）についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1022292/1022293/1044181/1044182.html"
-  },
-  {
-    "id": "fe6d9b51",
-    "title": "子ども未来プラザ鎌倉令和9年1月の行事",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-24",
-    "summary": "子ども未来プラザ鎌倉令和9年1月の行事についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1022292/1022293/1044181/index.html"
-  },
-  {
-    "id": "6401934c",
-    "title": "子ども未来プラザ鎌倉令和9年1月",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-24",
-    "summary": "子ども未来プラザ鎌倉令和9年1月についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1022292/1022293/1044166.html"
-  },
-  {
-    "id": "397d6d89",
-    "title": "まなびの広場【子ども未来プラザ東四つ木】",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-24",
-    "summary": "まなびの広場【子ども未来プラザ東四つ木】についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1022292/1033846/1044130/1044143.html"
-  },
-  {
-    "id": "bb6f485d",
-    "title": "あそびの広場【子ども未来プラザ東四つ木】",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-24",
-    "summary": "あそびの広場【子ども未来プラザ東四つ木】についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1022292/1033846/1044130/1044142.html"
-  },
-  {
-    "id": "7b2bfa0d",
-    "title": "☆いっとき預かり☆ぱんだ",
-    "category": "イベント",
-    "categorySlug": "event",
-    "date": "2026-12-24",
-    "summary": "☆いっとき預かり☆ぱんだについての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1022292/1033846/1044130/1044141.html"
-  },
-  {
-    "id": "fa1b061b",
-    "title": "☆給食体験☆もぐもぐランチ【子ども未来プラザ東四つ木】",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-24",
-    "summary": "☆給食体験☆もぐもぐランチ【子ども未来プラザ東四つ木】についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1022292/1033846/1044130/1044140.html"
-  },
-  {
-    "id": "41f2fb71",
-    "title": "1月から申し込みが始まる乳幼児親子向け2月の行事・講座【子ども未来プラザ東四つ木】",
-    "category": "子育て",
-    "categorySlug": "kosodate",
-    "date": "2026-12-24",
-    "summary": "1月から申し込みが始まる乳幼児親子向け2月の行事・講座【子ども未来プラザ東四つ木】についての最新情報です。詳細はリンクよりご確認ください。",
-    "url": "https://www.city.katsushika.lg.jp/event/1022292/1033846/1044130/1044139.html"
   }
 ]
